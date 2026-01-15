@@ -1,0 +1,8 @@
+---
+-  name: Apply Security Baseline
+   hosts: web_servers
+   become: yes
+
+
+   roles:
+     - firewall_defense #new roles
